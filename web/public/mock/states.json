@@ -1,0 +1,653 @@
+[
+ {
+  "entity_id": "sensor.ecowitt_outdoor_temp",
+  "state": "5.7",
+  "attributes": {
+   "friendly_name": "Outdoor temp",
+   "unit_of_measurement": "°C"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.ecowitt_feels_like_temp",
+  "state": "4.1",
+  "attributes": {
+   "friendly_name": "Feels like",
+   "unit_of_measurement": "°C"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.ecowitt_outdoor_humidity",
+  "state": "94",
+  "attributes": {
+   "friendly_name": "Outdoor humidity",
+   "unit_of_measurement": "%"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.ecowitt_wind_speed",
+  "state": "5",
+  "attributes": {
+   "friendly_name": "Wind speed",
+   "unit_of_measurement": "km/h"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.ecowitt_wind_gust",
+  "state": "2.16",
+  "attributes": {
+   "friendly_name": "Wind gust",
+   "unit_of_measurement": "km/h"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.ecowitt_wind_direction",
+  "state": "225",
+  "attributes": {
+   "friendly_name": "Wind direction",
+   "unit_of_measurement": "°"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.ecowitt_daily_rain",
+  "state": "0.0",
+  "attributes": {
+   "friendly_name": "Daily rain",
+   "unit_of_measurement": "mm"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.ecowitt_rain_rate",
+  "state": "0.0",
+  "attributes": {
+   "friendly_name": "Rain rate",
+   "unit_of_measurement": "mm/h"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.ecowitt_pressure_relative",
+  "state": "1028.3",
+  "attributes": {
+   "friendly_name": "Relative pressure",
+   "unit_of_measurement": "hPa"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.ecowitt_uv_index",
+  "state": "0",
+  "attributes": {
+   "friendly_name": "UV index",
+   "unit_of_measurement": "UV index"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.ecowitt_solar_radiation",
+  "state": "0.0",
+  "attributes": {
+   "friendly_name": "Solar radiation",
+   "unit_of_measurement": "W/m²"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.ecowitt_dewpoint",
+  "state": "4.8",
+  "attributes": {
+   "friendly_name": "Dew point",
+   "unit_of_measurement": "°C"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.ecowitt_battery",
+  "state": "20",
+  "attributes": {
+   "friendly_name": "Outdoor battery",
+   "unit_of_measurement": "%"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.ecowitt_temperature_indoor",
+  "state": "23.6",
+  "attributes": {
+   "friendly_name": "Indoor temp",
+   "unit_of_measurement": "°C"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.ecowitt_humidity_humidityin",
+  "state": "41",
+  "attributes": {
+   "friendly_name": "Indoor humidity",
+   "unit_of_measurement": "%"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.netatmo_weather_station_temperature",
+  "state": "21.1",
+  "attributes": {
+   "friendly_name": "Soggiorno temperatura",
+   "unit_of_measurement": "°C"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.netatmo_weather_station_humidity",
+  "state": "52",
+  "attributes": {
+   "friendly_name": "Soggiorno umidita",
+   "unit_of_measurement": "%"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.netatmo_weather_station_carbon_dioxide",
+  "state": "640",
+  "attributes": {
+   "friendly_name": "Soggiorno CO2",
+   "unit_of_measurement": "ppm"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.netatmo_weather_station_noise",
+  "state": "36",
+  "attributes": {
+   "friendly_name": "Soggiorno rumore",
+   "unit_of_measurement": "dB"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.netatmo_weather_station_additional_indoor_module_temperature",
+  "state": "20.4",
+  "attributes": {
+   "friendly_name": "Camera temperatura",
+   "unit_of_measurement": "°C"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.netatmo_weather_station_additional_indoor_module_humidity",
+  "state": "53",
+  "attributes": {
+   "friendly_name": "Camera umidita",
+   "unit_of_measurement": "%"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.netatmo_weather_station_additional_indoor_module_carbon_dioxide",
+  "state": "780",
+  "attributes": {
+   "friendly_name": "Camera CO2",
+   "unit_of_measurement": "ppm"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.netatmo_weather_station_outdoor_module_temperature",
+  "state": "6.4",
+  "attributes": {
+   "friendly_name": "Loggia temperatura",
+   "unit_of_measurement": "°C"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.netatmo_weather_station_outdoor_module_humidity",
+  "state": "93",
+  "attributes": {
+   "friendly_name": "Loggia umidita",
+   "unit_of_measurement": "%"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.netatmo_weather_station_rain_module_rain",
+  "state": "unavailable",
+  "attributes": {
+   "friendly_name": "Pioggia",
+   "unit_of_measurement": "mm"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.netatmo_weather_station_wind_module_wind_strength",
+  "state": "unavailable",
+  "attributes": {
+   "friendly_name": "Vento",
+   "unit_of_measurement": "km/h"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.ecowitt_soil_moisture_2",
+  "state": "21",
+  "attributes": {
+   "friendly_name": "Pino Alpino",
+   "unit_of_measurement": "%"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.ecowitt_soil_moisture_battery_2",
+  "state": "40",
+  "attributes": {
+   "friendly_name": "Pino Alpino batteria",
+   "unit_of_measurement": "%"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.ecowitt_soil_moisture_1",
+  "state": "28",
+  "attributes": {
+   "friendly_name": "Rosmarino",
+   "unit_of_measurement": "%"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.ecowitt_soil_moisture_battery_1",
+  "state": "80",
+  "attributes": {
+   "friendly_name": "Rosmarino batteria",
+   "unit_of_measurement": "%"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.system_monitor_processor_use",
+  "state": "3",
+  "attributes": {
+   "friendly_name": "CPU",
+   "unit_of_measurement": "%"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.system_monitor_memory_usage",
+  "state": "28.4",
+  "attributes": {
+   "friendly_name": "RAM",
+   "unit_of_measurement": "%"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.system_monitor_disk_usage",
+  "state": "11.0",
+  "attributes": {
+   "friendly_name": "Disco",
+   "unit_of_measurement": "%"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.system_monitor_processor_temperature",
+  "state": "42.8",
+  "attributes": {
+   "friendly_name": "CPU temp",
+   "unit_of_measurement": "°C"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.router_download_throughput",
+  "state": "78.1",
+  "attributes": {
+   "friendly_name": "Router download",
+   "unit_of_measurement": "kB/s"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.router_upload_throughput",
+  "state": "39.4",
+  "attributes": {
+   "friendly_name": "Router upload",
+   "unit_of_measurement": "kB/s"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.router_cpu_temperature",
+  "state": "89",
+  "attributes": {
+   "friendly_name": "Router CPU temp",
+   "unit_of_measurement": "°C"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.router_external_ip",
+  "state": "203.0.113.42",
+  "attributes": {
+   "friendly_name": "Router IP esterno"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.pi_hole_dns_queries",
+  "state": "62587",
+  "attributes": {
+   "friendly_name": "Pi-hole query",
+   "unit_of_measurement": "queries"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.pi_hole_ads_percentage_blocked",
+  "state": "14.2154121398926",
+  "attributes": {
+   "friendly_name": "Pi-hole % bloccate",
+   "unit_of_measurement": "%"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.pi_hole_ads_blocked",
+  "state": "8897",
+  "attributes": {
+   "friendly_name": "Pi-hole bloccate",
+   "unit_of_measurement": "ads"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.system_monitor_uptime",
+  "state": "2026-11-26T18:55:57+00:00",
+  "attributes": {
+   "friendly_name": "Uptime"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "binary_sensor.router_connection",
+  "state": "on",
+  "attributes": {
+   "friendly_name": "Router connessione"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "binary_sensor.pi_hole_status",
+  "state": "on",
+  "attributes": {
+   "friendly_name": "Pi-hole"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "binary_sensor.homeserver_connected_to_control",
+  "state": "on",
+  "attributes": {
+   "friendly_name": "homeserver"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "binary_sensor.laptop_connected_to_control",
+  "state": "off",
+  "attributes": {
+   "friendly_name": "MacBook"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "binary_sensor.phone_connected_to_control",
+  "state": "off",
+  "attributes": {
+   "friendly_name": "iPhone"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.backup_last_successful_automatic_backup",
+  "state": "unknown",
+  "attributes": {
+   "friendly_name": "Backup"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "update.ecowitt_local",
+  "state": "off",
+  "attributes": {
+   "friendly_name": "Ecowitt Local"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "update.router_firmware",
+  "state": "off",
+  "attributes": {
+   "friendly_name": "Router firmware"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "update.pi_hole_core_update_available",
+  "state": "off",
+  "attributes": {
+   "friendly_name": "Pi-hole Core"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "update.pi_hole_ftl_update_available",
+  "state": "off",
+  "attributes": {
+   "friendly_name": "Pi-hole FTL"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "update.pi_hole_web_update_available",
+  "state": "off",
+  "attributes": {
+   "friendly_name": "Pi-hole Web"
+  },
+  "last_changed": "2026-11-28T00:54:10.265735+00:00"
+ },
+ {
+  "entity_id": "sensor.ecowitt_temperature_2",
+  "state": "7.5",
+  "attributes": {
+   "unit_of_measurement": "°C",
+   "friendly_name": "Pino Alpino Soil Temperature"
+  }
+ },
+ {
+  "entity_id": "sensor.ecowitt_soil_conductivity_2",
+  "state": "30",
+  "attributes": {
+   "unit_of_measurement": "μS/cm",
+   "friendly_name": "Pino Alpino Soil Conductivity"
+  }
+ },
+ {
+  "entity_id": "switch.living_room_desk",
+  "state": "on",
+  "attributes": {
+   "friendly_name": "Living Room Desk"
+  }
+ },
+ {
+  "entity_id": "switch.bedroom_nightstand",
+  "state": "off",
+  "attributes": {
+   "friendly_name": "Bedroom Nightstand"
+  }
+ },
+ {
+  "entity_id": "light.soggiorno_lampada",
+  "state": "on",
+  "attributes": {
+   "friendly_name": "Soggiorno Lampada"
+  }
+ },
+ {
+  "entity_id": "vacuum.robot",
+  "state": "docked",
+  "attributes": {
+   "fan_speed": "balanced",
+   "fan_speed_list": [
+    "quiet",
+    "balanced",
+    "turbo",
+    "max",
+    "gentle"
+   ]
+  },
+  "last_changed": "2026-12-22T09:10:00+00:00"
+ },
+ {
+  "entity_id": "sensor.robot_battery",
+  "state": "100",
+  "attributes": {
+   "unit_of_measurement": "%"
+  },
+  "last_changed": "2026-12-22T09:10:00+00:00"
+ },
+ {
+  "entity_id": "sensor.robot_cleaning_area",
+  "state": "46",
+  "attributes": {
+   "unit_of_measurement": "m²"
+  },
+  "last_changed": "2026-12-22T09:10:00+00:00"
+ },
+ {
+  "entity_id": "sensor.robot_cleaning_time",
+  "state": "52",
+  "attributes": {
+   "unit_of_measurement": "min"
+  },
+  "last_changed": "2026-12-22T09:10:00+00:00"
+ },
+ {
+  "entity_id": "sensor.robot_last_clean_end",
+  "state": "2026-12-22T09:10:00+00:00",
+  "attributes": {},
+  "last_changed": "2026-12-22T09:10:00+00:00"
+ },
+ {
+  "entity_id": "sensor.robot_main_brush_time_left",
+  "state": "212",
+  "attributes": {
+   "unit_of_measurement": "h"
+  },
+  "last_changed": "2026-12-22T09:10:00+00:00"
+ },
+ {
+  "entity_id": "sensor.robot_side_brush_time_left",
+  "state": "58",
+  "attributes": {
+   "unit_of_measurement": "h"
+  },
+  "last_changed": "2026-12-22T09:10:00+00:00"
+ },
+ {
+  "entity_id": "sensor.robot_filter_time_left",
+  "state": "9",
+  "attributes": {
+   "unit_of_measurement": "h"
+  },
+  "last_changed": "2026-12-22T09:10:00+00:00"
+ },
+ {
+  "entity_id": "sensor.robot_sensor_time_left",
+  "state": "21",
+  "attributes": {
+   "unit_of_measurement": "h"
+  },
+  "last_changed": "2026-12-22T09:10:00+00:00"
+ },
+ {
+  "entity_id": "sensor.robot_vacuum_error",
+  "state": "none",
+  "attributes": {},
+  "last_changed": "2026-12-22T09:10:00+00:00"
+ },
+ {
+  "entity_id": "sensor.robot_dock_error",
+  "state": "ok",
+  "attributes": {},
+  "last_changed": "2026-12-22T09:10:00+00:00"
+ },
+ {
+  "entity_id": "sensor.robot_total_cleaning_area",
+  "state": "3180",
+  "attributes": {
+   "unit_of_measurement": "m²"
+  },
+  "last_changed": "2026-12-22T09:10:00+00:00"
+ },
+ {
+  "entity_id": "sensor.robot_total_cleaning_count",
+  "state": "71",
+  "attributes": {},
+  "last_changed": "2026-12-22T09:10:00+00:00"
+ },
+ {
+  "entity_id": "select.robot_mop_intensity",
+  "state": "medium",
+  "attributes": {
+   "options": [
+    "off",
+    "low",
+    "medium",
+    "high"
+   ]
+  },
+  "last_changed": "2026-12-22T09:10:00+00:00"
+ },
+ {
+  "entity_id": "binary_sensor.robot_mop_attached",
+  "state": "on",
+  "attributes": {},
+  "last_changed": "2026-12-22T09:10:00+00:00"
+ },
+ {
+  "entity_id": "binary_sensor.robot_water_box_attached",
+  "state": "on",
+  "attributes": {},
+  "last_changed": "2026-12-22T09:10:00+00:00"
+ },
+ {
+  "entity_id": "binary_sensor.robot_water_shortage",
+  "state": "off",
+  "attributes": {},
+  "last_changed": "2026-12-22T09:10:00+00:00"
+ },
+ {
+  "entity_id": "sensor.netatmo_weather_station_additional_indoor_module_battery",
+  "state": "74",
+  "attributes": {
+   "unit_of_measurement": "%"
+  },
+  "last_changed": "2026-12-22T09:10:00+00:00"
+ },
+ {
+  "entity_id": "sensor.netatmo_weather_station_outdoor_module_battery",
+  "state": "58",
+  "attributes": {
+   "unit_of_measurement": "%"
+  },
+  "last_changed": "2026-12-22T09:10:00+00:00"
+ }
+]

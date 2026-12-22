@@ -1,0 +1,20 @@
+services:
+  fg-home:
+    build: .
+    container_name: fg-home
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      HA_URL: ${HA_URL:-http://host.docker.internal:8123}
+      TZ: ${TZ:-Europe/Zurich}
+    volumes:
+      - ./data:/data
+    ports:
+      - "127.0.0.1:8090:8090"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8090/api/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3

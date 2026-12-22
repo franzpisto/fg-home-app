@@ -1,0 +1,17 @@
+node_modules/
+dist/
+__pycache__/
+*.log
+.DS_Store
+demo.html
+
+# segreti e dati del server: mai nel repository
+.env
+.env.*
+!.env.example
+data/*
+!data/.gitkeep
+*.pem
+*.key
+secrets.yaml
+report.conf

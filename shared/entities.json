@@ -1,0 +1,145 @@
+{
+  "out": {
+    "temp": "sensor.ecowitt_outdoor_temp",
+    "feels": "sensor.ecowitt_feels_like_temp",
+    "hum": "sensor.ecowitt_outdoor_humidity",
+    "wind": "sensor.ecowitt_wind_speed",
+    "gust": "sensor.ecowitt_wind_gust",
+    "dir": "sensor.ecowitt_wind_direction",
+    "rain": "sensor.ecowitt_daily_rain",
+    "rate": "sensor.ecowitt_rain_rate",
+    "press": "sensor.ecowitt_pressure_relative",
+    "uv": "sensor.ecowitt_uv_index",
+    "solar": "sensor.ecowitt_solar_radiation",
+    "dew": "sensor.ecowitt_dewpoint",
+    "bat": "sensor.ecowitt_battery"
+  },
+  "gateway": {
+    "temp": "sensor.ecowitt_temperature_indoor",
+    "hum": "sensor.ecowitt_humidity_humidityin"
+  },
+  "living": {
+    "temp": "sensor.netatmo_weather_station_temperature",
+    "hum": "sensor.netatmo_weather_station_humidity",
+    "co2": "sensor.netatmo_weather_station_carbon_dioxide",
+    "noise": "sensor.netatmo_weather_station_noise"
+  },
+  "bedroom": {
+    "temp": "sensor.netatmo_weather_station_additional_indoor_module_temperature",
+    "hum": "sensor.netatmo_weather_station_additional_indoor_module_humidity",
+    "co2": "sensor.netatmo_weather_station_additional_indoor_module_carbon_dioxide",
+    "bat": "sensor.netatmo_weather_station_additional_indoor_module_battery"
+  },
+  "loggia": {
+    "temp": "sensor.netatmo_weather_station_outdoor_module_temperature",
+    "hum": "sensor.netatmo_weather_station_outdoor_module_humidity",
+    "bat": "sensor.netatmo_weather_station_outdoor_module_battery"
+  },
+  "plants": [
+    {
+      "name": "Rosmarino",
+      "soil": "sensor.ecowitt_soil_moisture_1",
+      "bat": "sensor.ecowitt_soil_moisture_battery_1"
+    },
+    {
+      "name": "Pino Alpino",
+      "soil": "sensor.ecowitt_soil_moisture_2",
+      "bat": "sensor.ecowitt_soil_moisture_battery_2",
+      "temp": "sensor.ecowitt_temperature_2",
+      "ec": "sensor.ecowitt_soil_conductivity_2",
+      "limits": {
+        "tempMin": -3,
+        "tempMax": 28,
+        "ecMax": 1000,
+        "ecWetMin": 20
+      }
+    }
+  ],
+  "sys": {
+    "cpu": "sensor.system_monitor_processor_use",
+    "ram": "sensor.system_monitor_memory_usage",
+    "disk": "sensor.system_monitor_disk_usage",
+    "temp": "sensor.system_monitor_processor_temperature",
+    "uptime": "sensor.system_monitor_uptime",
+    "wan": "binary_sensor.router_connection",
+    "down": "sensor.router_download_throughput",
+    "up": "sensor.router_upload_throughput",
+    "routerTemp": "sensor.router_cpu_temperature",
+    "ip": "sensor.router_external_ip",
+    "pihole": "binary_sensor.pi_hole_status",
+    "queries": "sensor.pi_hole_dns_queries",
+    "pct": "sensor.pi_hole_ads_percentage_blocked",
+    "tailscale": {
+      "homeserver": "binary_sensor.homeserver_connected_to_control",
+      "laptop": "binary_sensor.laptop_connected_to_control",
+      "phone": "binary_sensor.phone_connected_to_control"
+    },
+    "backup": "sensor.backup_last_successful_automatic_backup",
+    "updates": [
+      "update.ecowitt_local",
+      "update.router_firmware",
+      "update.pi_hole_core_update_available",
+      "update.pi_hole_ftl_update_available",
+      "update.pi_hole_web_update_available"
+    ]
+  },
+  "batteryLow": 25,
+  "prefixes": [
+    "light."
+  ],
+  "plugs": [
+    {
+      "entity": "switch.living_room_desk",
+      "name": "Scrivania",
+      "icon": "desk"
+    },
+    {
+      "entity": "switch.bedroom_nightstand",
+      "name": "Comodino",
+      "icon": "nightstand"
+    }
+  ],
+  "cameras": [],
+  "agenda": {
+    "calendars": [
+      "Casa"
+    ],
+    "todo": []
+  },
+  "markets": [
+    {
+      "sym": "^SSMI",
+      "name": "SMI",
+      "desc": "Swiss Market Index",
+      "ccy": "CHF"
+    },
+    {
+      "sym": "^GSPC",
+      "name": "S&P 500",
+      "desc": "S&P 500",
+      "ccy": "USD"
+    },
+    {
+      "sym": "EURCHF=X",
+      "name": "EUR/CHF",
+      "desc": "Euro / Swiss franc",
+      "ccy": "CHF"
+    }
+  ],
+  "robot": {
+    "name": "Robot",
+    "room": "soggiorno",
+    "ignore": [
+      "altro_robot"
+    ]
+  },
+  "trains": {
+    "station": "Zürich Stadelhofen",
+    "towards": "Zürich HB",
+    "platforms": {
+      "towards": "1",
+      "away": "2"
+    },
+    "away": "Rapperswil"
+  }
+}

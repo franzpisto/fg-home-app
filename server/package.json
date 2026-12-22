@@ -1,0 +1,19 @@
+{
+  "name": "fg-home-server",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@fastify/static": "^11.0.0",
+    "fastify": "^5.12.8",
+    "web-push": "^4.0.0",
+    "ws": "^8.23.1"
+  }
+}

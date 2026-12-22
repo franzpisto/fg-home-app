@@ -1,0 +1,90 @@
+[
+ {
+  "d": 0,
+  "t": "20:30",
+  "min": 120,
+  "summary": "Cena fuori",
+  "calendar": "Casa",
+  "location": ""
+ },
+ {
+  "d": 1,
+  "t": "18:30",
+  "min": 90,
+  "summary": "Corso di lingua",
+  "calendar": "Casa",
+  "location": ""
+ },
+ {
+  "d": 2,
+  "t": "12:30",
+  "min": 60,
+  "summary": "Pranzo",
+  "calendar": "Casa",
+  "location": ""
+ },
+ {
+  "d": 6,
+  "t": "10:00",
+  "min": 60,
+  "summary": "Dentista",
+  "calendar": "Casa",
+  "location": ""
+ },
+ {
+  "d": 8,
+  "t": "18:30",
+  "min": 90,
+  "summary": "Corso di lingua",
+  "calendar": "Casa",
+  "location": ""
+ },
+ {
+  "d": -4,
+  "t": "18:30",
+  "min": 90,
+  "summary": "Corso di lingua",
+  "calendar": "Casa",
+  "location": ""
+ },
+ {
+  "d": -9,
+  "t": "20:00",
+  "min": 120,
+  "summary": "Cinema",
+  "calendar": "Casa",
+  "location": ""
+ },
+ {
+  "d": -7,
+  "t": "19:30",
+  "min": 120,
+  "summary": "Concerto",
+  "calendar": "Casa",
+  "location": ""
+ },
+ {
+  "d": 4,
+  "allDay": true,
+  "days": 2,
+  "summary": "Weekend al lago",
+  "calendar": "Casa",
+  "location": ""
+ },
+ {
+  "d": 11,
+  "allDay": true,
+  "days": 1,
+  "summary": "Compleanno",
+  "calendar": "Casa",
+  "location": ""
+ },
+ {
+  "d": -18,
+  "allDay": true,
+  "days": 3,
+  "summary": "Ospiti",
+  "calendar": "Casa",
+  "location": ""
+ }
+]

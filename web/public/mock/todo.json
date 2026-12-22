@@ -1,0 +1,39 @@
+{
+ "lists": [
+  "Spesa",
+  "Promemoria",
+  "Viaggi"
+ ],
+ "items": [
+  {
+   "list": "Spesa",
+   "uid": "m1",
+   "summary": "Caffè",
+   "d": null
+  },
+  {
+   "list": "Spesa",
+   "uid": "m2",
+   "summary": "Lampadine",
+   "d": -1
+  },
+  {
+   "list": "Promemoria",
+   "uid": "m3",
+   "summary": "Annaffiare il rosmarino",
+   "d": 0
+  },
+  {
+   "list": "Promemoria",
+   "uid": "m4",
+   "summary": "Chiamare l'idraulico",
+   "d": 2
+  },
+  {
+   "list": "Viaggi",
+   "uid": "m5",
+   "summary": "Prenotare il treno",
+   "d": null
+  }
+ ]
+}
